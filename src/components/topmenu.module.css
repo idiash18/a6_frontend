@@ -1,0 +1,30 @@
+.menucontainer{
+    height: 50px;
+    background-color: rgb(46, 29, 41);
+    position: fixed;
+    top:0px;
+    left:0px;
+    right:0px;
+    border-top: 1px solid rgb(0, 0, 0);
+    border-bottom: 1px solid rgb(0, 0, 0);
+    z-index: 1000;
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: row;
+     gap: 20px;  
+}
+
+.logoimg{
+    height:100%;
+    width: auto;
+}
+
+.itemcontainer{
+    width:120 px;
+    text-align: center;
+    margin-top: auto;
+    margin-bottom: auto;
+    font-family:PlayFair;
+    font-size: 10pt;
+    color: rgb(255, 255, 255);
+}
